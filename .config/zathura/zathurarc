@@ -8,5 +8,11 @@ map H adjust_window best-fit
 unmap q
 unmap d
 
+#Smooth Scrolling
+map <Down> scroll smooth-down
+map <Up> scroll smooth-up
+map <Left> scroll smooth-left
+map <Right> scroll smooth-right
+
 #include zathura-nord
 

@@ -14,7 +14,7 @@ alias config='/usr/bin/git --git-dir=/home/ca/dotfiles/ --work-tree=/home/ca'
 
 alias cum='cmatrix'
 
-alias clearclip='clipman clear --all'
+alias clearclip='cliphist wipe'
 
 alias doom='~/.emacs.d/bin/doom'
 
