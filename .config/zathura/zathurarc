@@ -9,6 +9,7 @@ unmap q
 unmap d
 
 #Smooth Scrolling
+set scroll-step 100
 map <Down> scroll smooth-down
 map <Up> scroll smooth-up
 map <Left> scroll smooth-left
